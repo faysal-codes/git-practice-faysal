@@ -1,7 +1,8 @@
-from utils import add, subtract
+from utils import add, subtract, multiply
 
 print('Md. Faysal')
 print('26 August, 2026')
 
 print(add(10, 5))
 print(subtract(10, 5))
+print(multiply(10, 5))
