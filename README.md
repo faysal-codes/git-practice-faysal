@@ -1,7 +1,7 @@
-# Project Title: GitHub Practice Project
-## Name: Md. Faysal
+# Git & GitHub Practice Project
+## Md. Faysal
 ### What this project does:
-This is a basic *GitHub* practice assignment project to learn version control, branching, and Python scripts.
+This is a Git and GitHub practice assignment project where I learned local repository setup, making commits, branching and merging, and pushing code to a public GitHub repository.
 
 ## Project Structure
 ```
@@ -26,12 +26,6 @@ git-practice-faysal/
     └── project-description.md
 ```
 
-## How to Run
-
-```bash
-python src/main.py
-```
-
-## Technologies Used
+## Languages Used
 
 - Python

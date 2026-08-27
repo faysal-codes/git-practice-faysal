@@ -1,6 +1,6 @@
 # Project Description
 
-This project is a GitHub practical assignment. It demonstrates:
+This project is a Git and GitHub practical assignment. It demonstrates:
 
 - Local Git repository initialization
 - Creating multiple commits with proper messages
